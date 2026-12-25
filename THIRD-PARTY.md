@@ -61,7 +61,7 @@ The components in `src/components/ui` come from shadcn/ui (https://ui.shadcn.com
 | react-dom | ^18.3.1 | MIT |
 | react-hook-form | ^7.61.1 | MIT |
 | react-resizable-panels | ^2.1.9 | MIT |
-| react-router-dom | ^6.30.1 | MIT |
+| react-router-dom | ^7.18.5 | MIT |
 | recharts | ^2.15.4 | MIT |
 | sonner | ^1.7.4 | MIT |
 | tailwind-merge | ^2.6.0 | MIT |
@@ -75,7 +75,6 @@ The components in `src/components/ui` come from shadcn/ui (https://ui.shadcn.com
 | --- | --- | --- |
 | @eslint/js | ^9.32.0 | MIT |
 | @playwright/test | ^1.57.0 | Apache-2.0 |
-| @tailwindcss/typography | ^0.5.16 | MIT |
 | @testing-library/jest-dom | ^6.6.0 | MIT |
 | @testing-library/react | ^16.0.0 | MIT |
 | @types/node | ^22.16.5 | MIT |
