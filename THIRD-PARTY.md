@@ -95,4 +95,4 @@ The components in `src/components/ui` come from shadcn/ui (https://ui.shadcn.com
 | vite | ^8.0.0 | MIT |
 | vitest | ^4.1.0 | MIT |
 
-Licences are those published on the npm registry for each package.
+Licences are those published on the npm registry for each package. The full texts for the runtime packages are in `public/third-party-licenses.txt`.
